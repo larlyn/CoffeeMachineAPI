@@ -1,0 +1,6 @@
+@CoffeeMachineAPI_HostAddress = https://localhost:32773
+
+GET {{CoffeeMachineAPI_HostAddress}}/coffee/brew-coffee
+Accept: application/json
+
+###
